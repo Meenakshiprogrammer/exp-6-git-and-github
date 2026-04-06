@@ -1,3 +1,4 @@
 Line 1: Initial content
+Line 2: Version A modification
 Line 2: Version B modification
 Line 3: Even more content
